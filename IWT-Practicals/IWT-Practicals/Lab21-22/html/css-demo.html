@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Demonstration</title>
+<link rel="stylesheet" href="../css/styles.css">
+<style>
+h2 {
+color: #1e6091;
+font-size: 1.4em;
+}
+#note {
+font-style: italic;
+color: hsl(0, 0%, 40%);
+}
+.highlight {
+background-color: hsl(50, 100%, 85%);
+padding: 0.25em 0.5em;
+}
+</style>
+</head>
+<body>
+<h1>CSS Demonstration</h1>
+<p class="lead">This paragraph is styled by the external stylesheet.</p>
+<h2>Internal CSS</h2>
+<article>
+<p class="highlight">This paragraph uses a class selector in an internal style block.</p>
+<p id="note">This paragraph uses an id selector and an italic font style.</p>
+</article>
+<h2>Inline CSS</h2>
+<p style="color: rgb(200, 50, 50); font-size: 1.2rem; font-weight: bold;">This paragraph uses an inline style attribute.</p>
+<h2>Lists and Links</h2>
+<ul>
+<li>Child selector styles this list item.</li>
+<li>Hover over this <a href="#">link</a> to see the pseudo-class.</li>
+</ul>
+</body>
+</html>

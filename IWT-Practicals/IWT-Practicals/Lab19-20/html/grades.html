@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Grades - Student Portal</title></head>
+<body>
+<a href="#main-content">Skip to main content</a>
+<header><h1>Student Portal</h1></header>
+<nav aria-label="Main"><ul>
+<li><a href="login.html">Log in</a></li>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="grades.html" aria-current="page">Grades</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></nav>
+<main id="main-content" tabindex="-1">
+<h2>Grades</h2>
+<section aria-labelledby="current-grades-heading"><h3 id="current-grades-heading">Current grades</h3>
+<table>
+<caption>Assessment scores for the current semester</caption>
+<thead><tr><th scope="col">Course</th><th scope="col">Assessment</th><th scope="col">Score</th><th scope="col">Status</th></tr></thead>
+<tbody>
+<tr><td>CS101</td><td>Quiz 1</td><td>18 out of 20</td><td>Graded</td></tr>
+<tr><td>MA201</td><td>Assignment 2</td><td>Not yet scored</td><td>Pending</td></tr>
+<tr><td>EN150</td><td>Essay 1</td><td>85 out of 100</td><td>Graded</td></tr>
+</tbody>
+</table>
+</section>
+<section aria-labelledby="review-heading"><h3 id="review-heading">Request a grade review</h3>
+<form action="thanks.html" method="get">
+<p><label for="review-course">Course</label><br><select id="review-course" name="course" required aria-required="true"><option value="">-- Select a course --</option><option value="CS101">CS101</option><option value="MA201">MA201</option><option value="EN150">EN150</option></select></p>
+<p><label for="reason">Reason for review</label><br><textarea id="reason" name="reason" rows="4" cols="40" required aria-required="true" aria-describedby="reason-hint"></textarea><br><small id="reason-hint">Briefly describe what you would like reviewed.</small></p>
+<p><button type="submit">Submit request</button></p>
+</form>
+</section>
+</main>
+<footer><p>&copy; 2026 Student Portal</p></footer>
+</body>
+</html>

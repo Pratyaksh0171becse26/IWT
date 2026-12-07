@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Demo</title>
+<style>
+.body {
+font-family: Georgia, "Times New Roman", serif;
+font-size: 1rem;
+line-height: 1.6;
+background-color: #f5f1e8;
+color: rgb(40, 40, 40);
+margin: 2em;}
+.title {
+font-size: 2.5em;
+font-weight: bold;
+color: navy;
+text-align: center;
+text-transform: uppercase;
+letter-spacing: 2px;
+}
+#intro {
+font-style: italic;
+text-align: center;
+color: #666;}
+article p {
+text-indent: 2em;
+text-align: justify;
+font-size: 110%;
+}
+article > h2 {
+color: darkred;
+border-bottom: 1px solid #999;
+padding-bottom: 0.25em;
+}
+a {
+color: teal;
+text-decoration: underline;
+}
+a:hover {
+color: crimson;
+text-decoration: none;
+}
+.highlight {
+background-color: #ffeb3b;
+font-weight: 700;
+padding: 0 0.25em;
+}
+</style>
+</head>
+<body>
+<h1 class="title">The Quiet Harbor</h1>
+<p id="intro">A short story about a town by the sea.</p>
+<article>
+<h2>Chapter One</h2>
+<p>Every morning, the fishing boats left the harbor before the sun rose, and every evening they returned with the tide. Maria watched them from the stone wall, counting the lanterns as they faded into the grey water.</p>
+<p>She had lived in the village all her life, and she knew each boat by the sound of its engine. <span class="highlight">Nothing</span> in the harbor ever changed without her noticing.</p>
+<p>Read more on the <a href="#">village history page</a>.</p>
+</article>
+<p style="color: green; font-size: 0.9rem; text-align: right;">Page last updated: November 2026</p>
+</body>
+</html>

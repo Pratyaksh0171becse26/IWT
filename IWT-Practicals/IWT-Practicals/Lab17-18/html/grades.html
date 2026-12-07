@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Grades | Student Portal</title></head>
+<body>
+<header><h1>Student Portal</h1></header>
+<nav><ul>
+<li><a href="login.html">Login</a></li>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="grades.html" aria-current="page">Grades</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></nav>
+<main>
+<section><h2>Current grades</h2>
+<table border="1">
+<thead><tr><th>Course</th><th>Assessment</th><th>Score</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>CS101</td><td>Quiz 1</td><td>18 / 20</td><td>Graded</td></tr>
+<tr><td>MA201</td><td>Assignment 2</td><td>--</td><td>Pending</td></tr>
+<tr><td>EN150</td><td>Essay 1</td><td>85 / 100</td><td>Graded</td></tr>
+</tbody>
+</table>
+</section>
+<section><h2>Request a grade review</h2>
+<form action="thanks.html" method="get">
+<p><label for="review-course">Course</label><br><select id="review-course" name="course" required><option value="">-- Select --</option><option value="CS101">CS101</option><option value="MA201">MA201</option><option value="EN150">EN150</option></select></p>
+<p><label for="reason">Reason for review</label><br><textarea id="reason" name="reason" rows="4" cols="40" required></textarea></p>
+<p><button type="submit">Submit request</button></p>
+</form>
+</section>
+</main>
+<footer><p>&copy; 2026 Student Portal</p></footer>
+</body>
+</html>

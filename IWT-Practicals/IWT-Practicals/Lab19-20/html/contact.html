@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact - Student Portal</title></head>
+<body>
+<a href="#main-content">Skip to main content</a>
+<header><h1>Student Portal</h1></header>
+<nav aria-label="Main"><ul>
+<li><a href="login.html">Log in</a></li>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="grades.html">Grades</a></li>
+<li><a href="contact.html" aria-current="page">Contact</a></li>
+</ul></nav>
+<main id="main-content" tabindex="-1">
+<h2>Contact support</h2>
+<section aria-labelledby="details-heading"><h3 id="details-heading">Contact details</h3>
+<address>Email: <a href="mailto:support@studentportal.edu">support@studentportal.edu</a><br>Phone: <a href="tel:+15550100">555-0100</a></address>
+</section>
+<section aria-labelledby="message-heading"><h3 id="message-heading">Send us a message</h3>
+<form action="thanks.html" method="get">
+<p><label for="name">Full name <span aria-hidden="true">(required)</span></label><br><input type="text" id="name" name="name" required aria-required="true" autocomplete="name"></p>
+<p><label for="email">Email address <span aria-hidden="true">(required)</span></label><br><input type="email" id="email" name="email" required aria-required="true" autocomplete="email" aria-describedby="email-hint"><br><small id="email-hint">Use your college email if you have one.</small></p>
+<p><label for="topic">Topic <span aria-hidden="true">(required)</span></label><br><select id="topic" name="topic" required aria-required="true"><option value="">-- Select a topic --</option><option value="account">Account</option><option value="courses">Courses</option><option value="grades">Grades</option></select></p>
+<p><label for="message">Message <span aria-hidden="true">(required)</span></label><br><textarea id="message" name="message" rows="5" cols="40" required aria-required="true"></textarea></p>
+<p><button type="submit">Send message</button> <button type="reset">Clear form</button></p>
+</form>
+</section>
+</main>
+<footer><p>&copy; 2026 Student Portal</p></footer>
+</body>
+</html>

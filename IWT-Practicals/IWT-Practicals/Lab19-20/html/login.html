@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Log in - Student Portal</title></head>
+<body>
+<a href="#main-content">Skip to main content</a>
+<header><h1>Student Portal</h1></header>
+<nav aria-label="Main"><ul>
+<li><a href="login.html" aria-current="page">Log in</a></li>
+<li><a href="index.html">Dashboard</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="grades.html">Grades</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul></nav>
+<main id="main-content" tabindex="-1">
+<h2>Log in to your account</h2>
+<form action="index.html" method="get">
+<p><label for="student-id">Student ID <span aria-hidden="true">(required)</span></label><br><input type="text" id="student-id" name="student_id" required aria-required="true" autocomplete="username" inputmode="numeric"></p>
+<p><label for="password">Password <span aria-hidden="true">(required)</span></label><br><input type="password" id="password" name="password" required aria-required="true" minlength="6" autocomplete="current-password" aria-describedby="password-hint"><br><small id="password-hint">Must be at least 6 characters.</small></p>
+<p><button type="submit">Log in</button></p>
+</form>
+<p>Forgot your password? <a href="contact.html">Contact support</a> for help.</p>
+</main>
+<footer><p>&copy; 2026 Student Portal</p></footer>
+</body>
+</html>
